@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and repository commit."
+title: "Posted Prices and Task Costs in AI Service Markets: A Measurement Framework"
+type: software
+authors:
+  - family-names: Shen
+    given-names: Jingming
+    affiliation: "School of Economics, Fujian Normal University"
+date-released: 2026-12-11
+repository-code: "https://github.com/TangTangLeYin/ai-service-market-measurement"
